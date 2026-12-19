@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1628"/><stop offset="1" stop-color="#13294b"/></linearGradient></defs>
+<rect width="1200" height="320" fill="url(#g)"/>
+<circle cx="1050" cy="60" r="140" fill="#c9a227" opacity="0.14"/>
+<text x="70" y="130" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="700" fill="#ffffff">Bangla Comment Triage</text>
+<text x="70" y="185" font-family="Segoe UI,Arial,sans-serif" font-size="27" fill="#c9a227">“dam koto?” → a prioritized reply queue</text>
+<text x="70" y="240" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#b8c6db">Bangla · Banglish · English — intents, priorities, reply drafts, SLA flags. Offline, explainable.</text>
+</svg>
